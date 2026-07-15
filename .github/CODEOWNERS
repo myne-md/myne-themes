@@ -1,0 +1,10 @@
+# Every submission requires maintainer review before merge (no auto-merge).
+# Adjust the handle(s) below to the actual myne-md maintainer team.
+* @kyzu-dev
+
+# Load-bearing tooling + governance get the same owner explicitly.
+/tools/       @kyzu-dev
+/schema/      @kyzu-dev
+/.github/     @kyzu-dev
+/GOVERNANCE.md @kyzu-dev
+/LICENSING.md  @kyzu-dev
